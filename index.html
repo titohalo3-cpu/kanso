@@ -3,6 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Seguridad: GitHub Pages no deja poner cabeceras, así que la CSP va en meta.
+       'unsafe-inline' en script-src solo por el import map (tools/versionar.mjs lo reescribe en cada publicación).
+       img-src https: porque las portadas pueden venir de cualquier web con https. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://hxrnztktuzvmqzdkdmqs.supabase.co wss://hxrnztktuzvmqzdkdmqs.supabase.co https://graphql.anilist.co https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>AnimeMatch · Mi diario de anime</title>
   <meta name="description" content="Mi diario de anime: cada serie con su portada, sus temporadas y la nota que le puse al terminarla.">
   <meta name="color-scheme" content="light">
@@ -12,9 +17,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://s4.anilist.co" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilos.css?v=20261116173128">
-  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/","./js/anilist.js":"./js/anilist.js?v=20261116173128","./js/animaciones.js":"./js/animaciones.js?v=20261116173128","./js/apilado.js":"./js/apilado.js?v=20261116173128","./js/config.js":"./js/config.js?v=20261116173128","./js/datos.js":"./js/datos.js?v=20261116173128","./js/main.js":"./js/main.js?v=20261116173128","./js/tunel.js":"./js/tunel.js?v=20261116173128","./js/visor.js":"./js/visor.js?v=20261116173128"}}</script>
-  <script type="module" src="js/main.js?v=20261116173128"></script>
+  <link rel="stylesheet" href="css/estilos.css?v=20261202163718">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/","./js/anilist.js":"./js/anilist.js?v=20261202163718","./js/animaciones.js":"./js/animaciones.js?v=20261202163718","./js/apilado.js":"./js/apilado.js?v=20261202163718","./js/config.js":"./js/config.js?v=20261202163718","./js/datos.js":"./js/datos.js?v=20261202163718","./js/main.js":"./js/main.js?v=20261202163718","./js/tunel.js":"./js/tunel.js?v=20261202163718","./js/visor.js":"./js/visor.js?v=20261202163718"}}</script>
+  <script type="module" src="js/main.js?v=20261202163718"></script>
 </head>
 <body>
   <a class="saltar" href="#lista">Saltar a la lista</a>
